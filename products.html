@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | Mithila Clean Care</title>
+    <meta name="description" content="Browse the full range of Mithila Clean Care cleaning products and discover their benefits." />
+    <meta name="theme-color" content="#0B4EA2" />
+    <link rel="icon" type="image/png" href="assets/images/Logo_main1.PNG" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen">
+      <div class="spinner"></div>
+    </div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <a href="https://wa.me/7050068900" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-moon-fill"></i></button>
+    <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+    <header class="site-header" id="top">
+      <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">
+            <img src="assets/images/Logo_main1.PNG" alt="Mithila Clean Care Logo" />
+            <span class="brand-text">Mithila Clean Care</span>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav align-items-lg-center">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-banner">
+        <div class="container py-5">
+          <div class="row align-items-center py-5">
+            <div class="col-lg-7" data-aos="fade-right">
+              <h1 class="display-5 fw-bold">Our Premium Product Range</h1>
+              <p class="lead text-muted">From kitchen care to institutional hygiene, every solution is built for visible results.</p>
+            </div>
+            <div class="col-lg-5" data-aos="zoom-in">
+              <div class="page-banner-card"><img src="assets/images/IMG_5607.PNG" alt="Mithila Clean Care product lineup" /></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5">
+        <div class="container">
+          <div class="row g-3 mb-4" data-aos="fade-up">
+            <div class="col-lg-6">
+              <input type="text" id="productSearch" class="form-control form-control-lg" placeholder="Search products..." />
+            </div>
+            <div class="col-lg-6">
+              <select id="categoryFilter" class="form-select form-select-lg">
+                <option value="all">All Categories</option>
+                <option value="dish">Dish Wash</option>
+                <option value="glass">Glass Cleaner</option>
+                <option value="hand">Hand Wash</option>
+                <option value="phenyl">Phenyl</option>
+                <option value="toilet">Toilet Cleaner</option>
+              </select>
+            </div>
+          </div>
+          <div class="row g-4" id="productGrid">
+            <div class="col-md-6 col-lg-4 product-item" data-category="dish" data-name="Dish Wash">
+              <div class="product-card large">
+                <img src="assets/images/DishWash2.PNG" alt="Dish Wash" />
+                <div class="p-4">
+                  <h5>Dish Wash</h5>
+                  <p>High-performance grease removal with a fresh fragrance and smooth finish.</p>
+                  <ul class="product-benefits">
+                    <li>Powerful grease-cutting action</li>
+                    <li>Gentle on hands</li>
+                    <li>Ideal for kitchenware and utensils</li>
+                  </ul>
+                  <button class="btn btn-primary rounded-pill" data-bs-toggle="modal" data-bs-target="#productModal" data-title="Dish Wash" data-image="assets/images/DishWash3.PNG" data-specs="Liquid concentrate • 500ml • Kitchen use" data-benefits="Cuts grease • Fresh fragrance • Safe handling" data-use="Apply on wet sponge and rinse thoroughly" data-packaging="Bottle pack • Eco-safe label" data-suitable="Homes, hotels, cafes">View Details</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 product-item" data-category="glass" data-name="Glass Cleaner">
+              <div class="product-card large">
+                <img src="assets/images/GlassClaener2.PNG" alt="Glass Cleaner" />
+                <div class="p-4">
+                  <h5>Glass Cleaner</h5>
+                  <p>Streak-free shine designed for windows, mirrors, tabletops, and chrome surfaces.</p>
+                  <ul class="product-benefits">
+                    <li>Streak-free formula</li>
+                    <li>Fast drying</li>
+                    <li>Suitable for smooth surfaces</li>
+                  </ul>
+                  <button class="btn btn-primary rounded-pill" data-bs-toggle="modal" data-bs-target="#productModal" data-title="Glass Cleaner" data-image="assets/images/GlassClaener2.PNG" data-specs="Fast-acting spray • 500ml • Mirror-safe" data-benefits="No streaks • Fast cleaning • Fresh scent" data-use="Spray on surface and wipe with microfiber cloth" data-packaging="Recyclable spray bottle" data-suitable="Homes, offices, showrooms">View Details</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 product-item" data-category="hand" data-name="Hand Wash">
+              <div class="product-card large">
+                <img src="assets/images/HandWash2.PNG" alt="Hand Wash" />
+                <div class="p-4">
+                  <h5>Hand Wash</h5>
+                  <p>Rich lather and lasting freshness for everyday hand hygiene.</p>
+                  <ul class="product-benefits">
+                    <li>Moisturizing feel</li>
+                    <li>Antibacterial action</li>
+                    <li>Elegant dispenser packaging</li>
+                  </ul>
+                  <button class="btn btn-primary rounded-pill" data-bs-toggle="modal" data-bs-target="#productModal" data-title="Hand Wash" data-image="assets/images/HandWash3.PNG" data-specs="Foaming hand wash • 250ml • Daily use" data-benefits="Refreshes skin • Rich foam • Safe formula" data-use="Dispense and rub for 20 seconds" data-packaging="Pump bottle • Premium finish" data-suitable="Homes, offices, clinics">View Details</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 product-item" data-category="phenyl" data-name="Rose Phenyl">
+              <div class="product-card large">
+                <img src="assets/images/RosePhenyl2.PNG" alt="Rose Phenyl" />
+                <div class="p-4">
+                  <h5>Rose Phenyl</h5>
+                  <p>Elegant fragrance and strong disinfecting power for floors and corridors.</p>
+                  <ul class="product-benefits">
+                    <li>Long-lasting fragrance</li>
+                    <li>Floor-safe dilution</li>
+                    <li>Ideal for high-traffic areas</li>
+                  </ul>
+                  <button class="btn btn-primary rounded-pill" data-bs-toggle="modal" data-bs-target="#productModal" data-title="Rose Phenyl" data-image="assets/images/RosePhenyl3.PNG" data-specs="Disinfectant phenyl • 1L • Rose fragrance" data-benefits="High hygiene • Fresh scent • Efficient dilution" data-use="Dilute as per instructions and mop or wipe surfaces" data-packaging="HDPE bottle • Leak-resistant cap" data-suitable="Households, hospitals, schools">View Details</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 product-item" data-category="toilet" data-name="Toilet Cleaner">
+              <div class="product-card large">
+                <img src="assets/images/ToiletCleaner2.PNG" alt="Toilet Cleaner" />
+                <div class="p-4">
+                  <h5>Toilet Cleaner</h5>
+                  <p>Deep-cleaning sanitation that removes stains and deodorizes powerfully.</p>
+                  <ul class="product-benefits">
+                    <li>Stain removal</li>
+                    <li>Powerful deodorizing</li>
+                    <li>Easy application</li>
+                  </ul>
+                  <button class="btn btn-primary rounded-pill" data-bs-toggle="modal" data-bs-target="#productModal" data-title="Toilet Cleaner" data-image="assets/images/ToiletCleaner3.PNG" data-specs="Acid-based cleaner • 500ml • Toilet-safe" data-benefits="Breaks stains • Deodorizes • Improves hygiene" data-use="Apply around bowl, leave briefly, scrub and rinse" data-packaging="Flip-top bottle • Secure closing" data-suitable="Homes, offices, public washrooms">View Details</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 product-item" data-category="phenyl" data-name="White Phenyl">
+              <div class="product-card large">
+                <img src="assets/images/WhitePhenyl3.PNG" alt="White Phenyl" />
+                <div class="p-4">
+                  <h5>White Phenyl</h5>
+                  <p>Bright clean finish with reliable disinfecting performance for floors and walls.</p>
+                  <ul class="product-benefits">
+                    <li>Disinfects surfaces</li>
+                    <li>Creates a fresh atmosphere</li>
+                    <li>Perfect for routine cleaning</li>
+                  </ul>
+                  <button class="btn btn-primary rounded-pill" data-bs-toggle="modal" data-bs-target="#productModal" data-title="White Phenyl" data-image="assets/images/WhitePhenyl3.PNG" data-specs="White phenyl • 1L • Surface disinfectant" data-benefits="Brightens spaces • Strong hygiene • Economical" data-use="Dilute and mop or wipe as needed" data-packaging="Large pack • Durable cap" data-suitable="Households, shops, facilities">View Details</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="productModalLabel">Product Details</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row g-4">
+              <div class="col-lg-5">
+                <img id="modalImage" src="" alt="Product" class="img-fluid rounded-4" />
+              </div>
+              <div class="col-lg-7">
+                <h4 id="modalTitle"></h4>
+                <p><strong>Specifications:</strong> <span id="modalSpecs"></span></p>
+                <p><strong>Benefits:</strong> <span id="modalBenefits"></span></p>
+                <p><strong>How to Use:</strong> <span id="modalUse"></span></p>
+                <p><strong>Packaging:</strong> <span id="modalPackaging"></span></p>
+                <p><strong>Suitable For:</strong> <span id="modalSuitable"></span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer-section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-3">
+            <a class="footer-brand" href="index.html">
+              <img src="assets/images/Logo_main.PNG" alt="Mithila Clean Care Logo" />
+              <span>Mithila Clean Care</span>
+            </a>
+            <p class="mt-3">Premium hygiene solutions for everyday and professional spaces.</p>
+          </div>
+          <div class="col-lg-3">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="products.html">Products</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <h5>Product Links</h5>
+            <ul class="list-unstyled footer-links">
+              <li><a href="products.html">Dish Wash</a></li>
+              <li><a href="products.html">Glass Cleaner</a></li>
+              <li><a href="products.html">Phenyl</a></li>
+              <li><a href="products.html">Toilet Cleaner</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <h5>Follow Us</h5>
+            <div class="social-links mt-2">
+              <a href="https://www.instagram.com/mithila.cleancare?igsh=eHRmbXk4YjBoeGwz" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom mt-4">
+          <p>© 2026 Mithila Clean Care. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

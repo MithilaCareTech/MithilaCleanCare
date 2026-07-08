@@ -1,0 +1,89 @@
+:root {
+  --app-vh: 100vh;
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: rgba(255,255,255,0.95);
+    padding: 16px;
+    border-radius: 20px;
+    margin-top: 10px;
+  }
+
+  body.dark-mode .navbar-collapse {
+    background: rgba(18,35,59,0.96);
+  }
+
+  .navbar-toggler {
+    position: fixed;
+    top: 18px;
+    right: 16px;
+    z-index: 10000;
+  }
+
+  .theme-toggle {
+    top: 74px;
+    right: 16px;
+    z-index: 10001;
+  }
+
+  .navbar-brand img {
+    width: 72px;
+    height: 72px;
+  }
+}
+
+@media (max-width: 767px) {
+  html,
+  body {
+    min-height: 100%;
+  }
+
+  .hero-section {
+    min-height: auto;
+  }
+
+  .page-banner {
+    padding-top: 104px;
+  }
+
+  .page-banner .container {
+    padding-top: 0.5rem !important;
+    padding-bottom: 1rem !important;
+  }
+
+  .page-banner .row {
+    align-items: flex-start;
+  }
+
+  .page-banner-card {
+    margin-top: 1rem;
+  }
+
+  .product-card img,
+  .category-card img {
+    height: 180px;
+  }
+
+  .product-card.large {
+    height: auto;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item.wide,
+  .gallery-item.tall {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .display-4 {
+    font-size: 2rem;
+  }
+
+  .display-5 {
+    font-size: 1.8rem;
+  }
+}
